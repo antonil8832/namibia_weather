@@ -270,3 +270,4 @@
 2026-12-02 15:06:59 | slot=peak | rows=9 (replaced 9) | flags=0
 2026-12-02 17:44:21 | slot=evening | rows=9 (replaced 0) | flags=0
 2026-12-02 19:06:46 | slot=evening | rows=9 (replaced 9) | flags=0
+2026-12-03 06:08:53 | slot=early_morning | ERROR | API failed after 3 attempts: <urlopen error _ssl.c:994: The handshake operation timed out> | no rows written
